@@ -1,0 +1,30 @@
+import UploadPanel from "../components/UploadPanel";
+import AnalysisSummary from "../components/AnalysisSummary";
+import IssueTable from "../components/IssueTable";
+import IssueChart from "../components/IssueChart";
+import DashboardCards from "../components/DashboardCards";
+import CodeAnalyzer from "../components/CodeAnalyzer";
+
+export default function Dashboard() {
+    const fakeIssues = [
+        { file: "Services/UserService.cs", line: 32, rule: "SYP001", message: "نام متد با حرف کوچک شروع شده است." },
+        { file: "Controllers/OrderController.cs", line: 87, rule: "SYP002", message: "کلاس بیش از ۳۰۰ خط دارد." },
+        { file: "Repositories/UserRepo.cs", line: 12, rule: "SYP001", message: "نام متد با حرف کوچک شروع شده است." },
+    ];
+
+    const issueData = [
+        { name: "SYP001", value: 21 },
+        { name: "SYP002", value: 10 },
+    ];
+
+    return (
+        <div className="grid gap-6">
+            <UploadPanel />
+            <AnalysisSummary score={92} totalIssues={fakeIssues.length} />
+            <IssueChart data={issueData} />
+            <IssueTable issues={fakeIssues} />
+            <DashboardCards />
+            <CodeAnalyzer />            
+        </div>
+    );
+}
