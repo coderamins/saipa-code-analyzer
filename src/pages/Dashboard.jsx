@@ -19,11 +19,11 @@ export default function Dashboard() {
 
     return (
         <div className="grid gap-6">
+            <DashboardCards />
             <UploadPanel />
             <AnalysisSummary score={92} totalIssues={fakeIssues.length} />
             <IssueChart data={issueData} />
-            <IssueTable issues={fakeIssues} />
-            <DashboardCards />
+            <IssueTable issues={fakeIssues} />            
             <CodeAnalyzer />            
         </div>
     );
