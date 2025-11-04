@@ -9,20 +9,20 @@ export default function Header() {
 
   return (
     <header className="shadow-sm p-4 flex justify-between items-center bg-white/50 transition-colors duration-300">
-      
+
       {/* نام پروژه سمت چپ */}
       <h2 className="text-lg font-bold text-saipaOrange dark:text-orange-400 whitespace-nowrap">
-        Code Mentor AI
+        کد آنالیزر هوشمند سایپا
       </h2>
 
       {/* نوار جستجو وسط */}
-      <div className="relative flex-1 max-w-lg mx-6">
+      <div className="relative flex-1 max-w-md mx-6">
         <input
           type="text"
           placeholder="جستجو ..."
           value={search}
           onChange={(e) => setSearch(e.target.value)}
-          className="w-full border border-gray-300 rounded px-3 py-2"
+          className="w-full border border-gray-200 rounded px-3 py-2 bg-white"
         />
         <FaSearch className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500" />
       </div>
