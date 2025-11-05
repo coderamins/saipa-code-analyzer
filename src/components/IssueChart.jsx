@@ -5,12 +5,12 @@ export default function IssueChart({ data }) {
   const COLORS = ["#f47b20", "#f9c74f", "#90be6d", "#577590"];
 
   return (
-    <div className="bg-white p-6 rounded-2xl shadow-md">
+    <div className="bg-white rounded-2xl shadow p-5 md:p-6 w-full max-w-xl">
       <h2 className="text-xl font-semibold mb-4 text-saipaOrange">
         توزیع خطاها بر اساس نوع قانون
       </h2>
 
-      <div className="h-64 w-full">
+      <div className="h-64 ">
         <ResponsiveContainer width="100%" height="100%">
           <PieChart>
             <Pie

@@ -21,7 +21,7 @@ export default function DashboardCards() {
 
       <div className="bg-white p-4 rounded-xl shadow text-center">
         <h3 className="font-bold mb-4 text-saipaOrange">وضعیت کدها</h3>
-        <div className="w-full h-40 ">
+        <div className="w-full h-43 ">
           <ResponsiveContainer>
             <PieChart>
               <Pie data={data} dataKey="value" outerRadius={70} label>

@@ -32,7 +32,7 @@ export default function CodeAnalyzer() {
       </h2>
 
       {status === "waiting" && (
-        <label className="cursor-pointer bg-saipaOrange text-white px-6 py-3 rounded-xl shadow hover:bg-orange-600 transition">
+        <label className="cursor-pointer bg-saipa-orange text-white px-6 py-3 rounded-xl shadow hover:bg-orange-600 transition">
           انتخاب فایل برای تحلیل
           <input
             type="file"

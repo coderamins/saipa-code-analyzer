@@ -4,6 +4,7 @@ import IssueTable from "../components/IssueTable";
 import IssueChart from "../components/IssueChart";
 import DashboardCards from "../components/DashboardCards";
 import CodeAnalyzer from "../components/CodeAnalyzer";
+import TopProjects from "../components/TopProjects";
 
 export default function Dashboard() {
     const fakeIssues = [
@@ -20,11 +21,14 @@ export default function Dashboard() {
     return (
         <div className="grid gap-6">
             <DashboardCards />
-            <UploadPanel />
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <TopProjects />
+                <UploadPanel />
+            </div>
             <AnalysisSummary score={92} totalIssues={fakeIssues.length} />
             <IssueChart data={issueData} />
-            <IssueTable issues={fakeIssues} />            
-            <CodeAnalyzer />            
+            <IssueTable issues={fakeIssues} />
+            <CodeAnalyzer />
         </div>
     );
 }
