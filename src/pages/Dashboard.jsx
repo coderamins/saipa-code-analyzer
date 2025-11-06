@@ -24,9 +24,10 @@ export default function Dashboard() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <TopProjects />
                 <UploadPanel />
+                <IssueChart data={issueData} />
             </div>
             <AnalysisSummary score={92} totalIssues={fakeIssues.length} />
-            <IssueChart data={issueData} />
+            
             <IssueTable issues={fakeIssues} />
             <CodeAnalyzer />
         </div>
